@@ -1,0 +1,1 @@
+import{it as e,n as t,vt as n}from"./chunks/framework.Do94GTuz.js";var r=JSON.parse(`{"title":"","description":"","frontmatter":{"qt_version":"6.12.1"},"headers":[],"relativePath":"assets/setup/index.md","filePath":"assets/setup/index.md"}`),i={name:`assets/setup/index.md`};function a(t,r,i,a,o,s){return n(),e(`div`)}var o=t(i,[[`render`,a]]);export{r as __pageData,o as default};
